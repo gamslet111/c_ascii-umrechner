@@ -1,0 +1,41 @@
+# depslib dependency file v1.0
+1637924818 source:c:\users\kilian.pfeifer\onedrive - htbluva st. pölten\fsst code blocks\asciicode\main.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
+1633078930 source:c:\users\kilian.pfeifer\onedrive - htbluva st. pölten\fsst code blocks\asciicode\console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1491203313 c:\users\kilian.pfeifer\onedrive - htbluva st. pölten\fsst code blocks\asciicode\console.h
+	<windows.h>
+	<conio.h>
+
+1637955600 source:c:\users\windows\documents\kilian\fssp\asciicode\console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1637955600 c:\users\windows\documents\kilian\fssp\asciicode\console.h
+	<windows.h>
+	<conio.h>
+
+1638022270 source:c:\users\windows\documents\kilian\fssp\asciicode\main.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
